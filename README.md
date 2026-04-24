@@ -42,5 +42,5 @@ It follows a clean structure with separation of concerns for better maintainabil
 ```bash
 mvn clean test
 
-Authir
+Author
 Manorama Sahoo
